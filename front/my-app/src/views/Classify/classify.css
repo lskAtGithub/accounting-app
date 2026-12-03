@@ -1,0 +1,126 @@
+.classify-page {
+  max-width: 640px;
+  margin: 0 auto;
+  padding: 16px;
+}
+
+.classify-head {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 12px;
+}
+
+.classify-count {
+  font-size: 13px;
+  color: #8a8f99;
+}
+
+.classify-add {
+  padding: 6px 14px;
+  border: 1px solid #409eff;
+  border-radius: 4px;
+  background: #409eff;
+  font-size: 13px;
+  color: #fff;
+  cursor: pointer;
+}
+
+.classify-add:hover {
+  background: #66b1ff;
+}
+
+.tree-root,
+.tree-children {
+  list-style: none;
+}
+
+.tree-row {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  padding: 8px 10px;
+  border-radius: 6px;
+}
+
+.tree-row:hover {
+  background: #f5f7fa;
+}
+
+.tree-row:hover .tree-ops {
+  visibility: visible;
+}
+
+.tree-arrow {
+  flex: none;
+  width: 18px;
+  text-align: center;
+  font-size: 16px;
+  color: #909399;
+  cursor: pointer;
+  transition: transform 0.15s ease;
+}
+
+.tree-arrow.collapsed {
+  transform: rotate(-90deg);
+}
+
+.tree-arrow.placeholder {
+  cursor: default;
+  opacity: 0;
+}
+
+.tree-name {
+  flex: 1;
+  font-size: 14px;
+  color: #1f2329;
+}
+
+.tree-ops {
+  visibility: hidden;
+  display: flex;
+  gap: 4px;
+}
+
+.tree-op {
+  padding: 2px 8px;
+  border: none;
+  border-radius: 4px;
+  background: transparent;
+  font-size: 12px;
+  color: #409eff;
+  cursor: pointer;
+}
+
+.tree-op:hover {
+  background: #ecf5ff;
+}
+
+.tree-op.danger {
+  color: #f56c6c;
+}
+
+.tree-op.danger:hover {
+  background: #fef0f0;
+}
+
+.form-label {
+  display: block;
+  margin-bottom: 8px;
+  font-size: 13px;
+  color: #4b515c;
+}
+
+.form-input {
+  width: 100%;
+  padding: 8px 12px;
+  border: 1px solid #dcdfe6;
+  border-radius: 4px;
+  font-size: 14px;
+  color: #1f2329;
+  outline: none;
+}
+
+.form-input:focus {
+  border-color: #409eff;
+}
