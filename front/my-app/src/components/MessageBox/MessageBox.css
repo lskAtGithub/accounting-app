@@ -1,0 +1,139 @@
+.messagebox-overlay {
+  position: fixed;
+  inset: 0;
+  z-index: 2000;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: rgba(0, 0, 0, 0.5);
+  animation: messagebox-fade 0.2s ease;
+}
+
+.messagebox-overlay.closing {
+  animation: messagebox-fade-out 0.2s ease forwards;
+}
+
+@keyframes messagebox-fade {
+  from {
+    opacity: 0;
+  }
+  to {
+    opacity: 1;
+  }
+}
+
+@keyframes messagebox-fade-out {
+  from {
+    opacity: 1;
+  }
+  to {
+    opacity: 0;
+  }
+}
+
+.messagebox-panel {
+  width: 400px;
+  max-width: calc(100vw - 32px);
+  border-radius: 8px;
+  background: #fff;
+  box-shadow: 0 12px 32px rgba(0, 0, 0, 0.16);
+  overflow: hidden;
+}
+
+.messagebox-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 14px 18px;
+  border-bottom: 1px solid #ebeef5;
+}
+
+.messagebox-title {
+  font-size: 15px;
+  font-weight: 600;
+  color: #1f2329;
+}
+
+.messagebox-close {
+  border: none;
+  background: transparent;
+  font-size: 18px;
+  line-height: 1;
+  color: #909399;
+  cursor: pointer;
+}
+
+.messagebox-close:hover {
+  color: #409eff;
+}
+
+.messagebox-body {
+  display: flex;
+  align-items: flex-start;
+  gap: 12px;
+  padding: 22px 18px;
+}
+
+.messagebox-icon {
+  flex: none;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 24px;
+  height: 24px;
+  border-radius: 50%;
+  color: #fff;
+  font-size: 14px;
+  font-weight: 700;
+}
+
+.messagebox-icon.warning {
+  background: #e6a23c;
+}
+
+.messagebox-icon.success {
+  background: #67c23a;
+}
+
+.messagebox-icon.info {
+  background: #909399;
+}
+
+.messagebox-message {
+  font-size: 14px;
+  line-height: 1.6;
+  color: #4b515c;
+}
+
+.messagebox-footer {
+  display: flex;
+  justify-content: flex-end;
+  gap: 10px;
+  padding: 12px 18px;
+  border-top: 1px solid #ebeef5;
+}
+
+.messagebox-btn {
+  padding: 6px 14px;
+  border: 1px solid #dcdfe6;
+  border-radius: 4px;
+  background: #fff;
+  font-size: 13px;
+  color: #4b515c;
+  cursor: pointer;
+}
+
+.messagebox-btn:hover {
+  border-color: #c6e2ff;
+  color: #409eff;
+}
+
+.messagebox-btn.primary {
+  border-color: #409eff;
+  background: #409eff;
+  color: #fff;
+}
+
+.messagebox-btn.primary:hover {
+  background: #66b1ff;
+}
