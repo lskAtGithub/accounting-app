@@ -1,0 +1,25 @@
+.header {
+  display: flex;
+  align-items: center;
+  gap: 24px;
+  padding: 16px;
+}
+
+.logo {
+  font-weight: 600;
+}
+
+.tabs-box {
+  display: flex;
+  gap: 16px;
+}
+
+.tab {
+  color: #666;
+  text-decoration: none;
+}
+
+.tab.is-active {
+  color: #1677ff;
+  font-weight: 600;
+}

@@ -1,0 +1,21 @@
+.not-found {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 12px;
+  padding: 48px 0;
+}
+
+.not-found-code {
+  font-size: 48px;
+  font-weight: 600;
+  color: #1677ff;
+}
+
+.not-found-text {
+  color: #999;
+}
+
+.not-found-back {
+  color: #1677ff;
+}

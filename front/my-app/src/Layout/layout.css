@@ -1,0 +1,16 @@
+.app-main {
+  width: 100vw;
+  height: 100vh;
+  padding: 8px;
+  background-color: #f1f1f1;
+}
+
+.content-main {
+  background-color: #fff;
+  border-radius: 8px;
+  padding: 16px;
+}
+
+.page-loading {
+  color: #999;
+}
