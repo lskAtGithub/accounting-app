@@ -1,0 +1,84 @@
+.dialog-overlay {
+  position: fixed;
+  inset: 0;
+  z-index: 1000;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: rgba(0, 0, 0, 0.5);
+}
+
+.dialog-panel {
+  width: 420px;
+  max-width: calc(100vw - 32px);
+  border-radius: 8px;
+  background: #fff;
+  box-shadow: 0 12px 32px rgba(0, 0, 0, 0.12);
+  overflow: hidden;
+}
+
+.dialog-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 16px 20px;
+  border-bottom: 1px solid #ebeef5;
+}
+
+.dialog-title {
+  font-size: 16px;
+  font-weight: 600;
+  color: #1f2329;
+}
+
+.dialog-close {
+  border: none;
+  background: transparent;
+  font-size: 20px;
+  line-height: 1;
+  color: #909399;
+  cursor: pointer;
+}
+
+.dialog-close:hover {
+  color: #409eff;
+}
+
+.dialog-body {
+  padding: 20px;
+  font-size: 14px;
+  color: #4b515c;
+}
+
+.dialog-footer {
+  display: flex;
+  justify-content: flex-end;
+  gap: 10px;
+  padding: 14px 20px;
+  border-top: 1px solid #ebeef5;
+}
+
+.dialog-btn {
+  padding: 7px 16px;
+  border: 1px solid #dcdfe6;
+  border-radius: 4px;
+  background: #fff;
+  font-size: 13px;
+  color: #4b515c;
+  cursor: pointer;
+}
+
+.dialog-btn:hover {
+  border-color: #c6e2ff;
+  color: #409eff;
+}
+
+.dialog-btn.primary {
+  border-color: #409eff;
+  background: #409eff;
+  color: #fff;
+}
+
+.dialog-btn.primary:hover {
+  background: #66b1ff;
+}
