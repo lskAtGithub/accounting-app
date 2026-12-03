@@ -3,3 +3,34 @@
   padding: 0;
   box-sizing: border-box;
 }
+
+/* 需要自定义滚动条的容器挂这个类 */
+html,
+body {
+  /* Firefox */
+  scrollbar-width: thin;
+  scrollbar-color: #c1c1c1 transparent;
+}
+
+/* Chrome / Edge / Safari */
+html,
+body::-webkit-scrollbar {
+  width: 1px; /* 纵向滚动条宽度 */
+  height: 1px; /* 横向滚动条高度 */
+}
+
+html,
+body::-webkit-scrollbar-thumb {
+  background-color: #c1c1c1;
+  border-radius: 1px;
+}
+
+html,
+body::-webkit-scrollbar-thumb:hover {
+  background-color: #a8a8a8;
+}
+
+html,
+body::-webkit-scrollbar-track {
+  background: transparent;
+}
