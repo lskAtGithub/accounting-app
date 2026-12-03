@@ -1,0 +1,13 @@
+.empty-container {
+  padding: 16px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-direction: column;
+  gap: 16px;
+  font-size: 24px;
+}
+.empty-icon {
+  width: 40%;
+  border-radius: 4px;
+}
