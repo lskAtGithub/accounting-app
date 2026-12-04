@@ -1,0 +1,20 @@
+[project]
+name = "accounting-api"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+authors = [
+    { name = "liushengkai", email = "liushengkai@fengtaotech.cn" }
+]
+requires-python = ">=3.13"
+dependencies = [
+    "fastapi[standard]>=0.165.1",
+    "sqlmodel>=0.0.50",
+    "uvicorn[standard]>=0.55.0",
+]
+
+[tool.uv]
+package = false
+
+[tool.ruff.lint.isort]
+known-first-party = ["app"]
