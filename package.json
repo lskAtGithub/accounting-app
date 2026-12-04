@@ -1,0 +1,26 @@
+{
+  "name": "accounting-app",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "tauri": "tauri",
+    "tauri:dev": "tauri dev",
+    "tauri:build": "tauri build"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/lskAtGithub/accounting-app.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "bugs": {
+    "url": "https://github.com/lskAtGithub/accounting-app/issues"
+  },
+  "homepage": "https://github.com/lskAtGithub/accounting-app#readme",
+  "devDependencies": {
+    "@tauri-apps/cli": "^2.13.0"
+  }
+}
