@@ -1,3 +1,3 @@
-from app.models.tag import Tag
+from app.models.tags import Tag
 
 __all__ = ["Tag"]
